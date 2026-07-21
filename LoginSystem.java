@@ -13,7 +13,7 @@ public class LoginSystem extends JFrame {
     private JLabel lblPassword;
 
     public LoginSystem() {
-        // frame widow
+        // frame window
         setTitle("Login System");
         setSize(400, 250);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
